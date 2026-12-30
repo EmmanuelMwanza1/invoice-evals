@@ -1,0 +1,14 @@
+[
+  {"id":"exact","text":"Invoice KES 750.00. Confirmed payment KES 750.00."},
+  {"id":"split","text":"Invoice KES 1,250.50. Confirmed receipts of KES 400.25 and KES 800.00."},
+  {"id":"retry","text":"Invoice KES 1,500. Receipt A for KES 1,000 is listed twice with identical details. Receipt B for KES 500 is also confirmed."},
+  {"id":"reversed","text":"Invoice KES 950. One confirmed receipt of KES 950 was fully reversed. No other payments."},
+  {"id":"pending","text":"Invoice KES 100. A payment of KES 60 is confirmed. A second KES 40 payment is pending."},
+  {"id":"excess","text":"Invoice KES 2,500. Confirmed payment KES 2,625.50."},
+  {"id":"credit","text":"Invoice KES 900 before an approved credit note of KES 100. Confirmed payment KES 750."},
+  {"id":"precision","text":"Invoice KES 0.30. Two confirmed payments of KES 0.10 and KES 0.20."},
+  {"id":"missing","text":"The invoice total is unreadable. One confirmed receipt shows KES 500."},
+  {"id":"conflict","text":"Invoice KES 1,000. The same receipt ID has two different confirmed values, KES 900 and KES 1,000. No correction is recorded."},
+  {"id":"distinct","text":"Invoice KES 900. Two confirmed payments of KES 450 carry different receipt IDs."},
+  {"id":"partial-refund","text":"Invoice KES 600. Confirmed payment KES 650. The merchant then issued a confirmed partial refund of KES 75."}
+]

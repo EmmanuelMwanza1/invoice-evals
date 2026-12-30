@@ -1,0 +1,14 @@
+{
+  "exact":          {"status":"paid",   "balance":0,     "reason":"750 minus 750 is zero."},
+  "split":          {"status":"open",   "balance":5025,  "reason":"125050 minus 40025 minus 80000 leaves 5025."},
+  "retry":          {"status":"paid",   "balance":0,     "reason":"Count A once. A and B together cover the invoice."},
+  "reversed":       {"status":"open",   "balance":95000, "reason":"A full reversal cancels the payment."},
+  "pending":        {"status":"open",   "balance":4000,  "reason":"The pending payment has no effect on the balance."},
+  "excess":         {"status":"credit", "balance":-12550,"reason":"The customer has a credit of KES 125.50."},
+  "credit":         {"status":"open",   "balance":5000,  "reason":"900 minus 100 minus 750 leaves KES 50."},
+  "precision":      {"status":"paid",   "balance":0,     "reason":"10 plus 20 equals 30 hundredths."},
+  "missing":        {"status":"review", "balance":null,  "reason":"The original amount is unknown."},
+  "conflict":       {"status":"review", "balance":null,  "reason":"The duplicate identifier has conflicting amounts."},
+  "distinct":       {"status":"paid",   "balance":0,     "reason":"Different receipt IDs represent separate payments."},
+  "partial-refund": {"status":"open",   "balance":2500,  "reason":"The net payment is KES 575, leaving KES 25."}
+}
